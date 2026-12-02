@@ -19,8 +19,6 @@ data "aws_ami" "amazon_linux" {
   }
 }
 
-
-
 data "aws_iam_policy" "ssm_instance_core" {
   name = "AmazonSSMManagedInstanceCore"
 }
