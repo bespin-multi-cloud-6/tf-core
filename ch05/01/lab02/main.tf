@@ -7,5 +7,5 @@ module "main" {
 module "iam" {
   source = "./modules/iam"
 
-  namespace = local.namespace  
+  namespace = local.namespace
 }

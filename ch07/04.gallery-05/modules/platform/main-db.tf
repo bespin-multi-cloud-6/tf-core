@@ -44,7 +44,7 @@ resource "aws_db_instance" "this" {
   username = local.db.username
   password = random_password.db.result
 
-  port     = local.db.port
+  port = local.db.port
 
   db_subnet_group_name   = aws_db_subnet_group.this.name
   vpc_security_group_ids = [aws_security_group.db_app.id]

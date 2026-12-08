@@ -1,9 +1,9 @@
 locals {
-    namespace = var.namespace
+  namespace = var.namespace
 
-    subnet = {
-        name = "public-a"
+  subnet = {
+    name = "public-a"
 
-        vpc_id = var.vpc_id
-    }
+    vpc_id = var.vpc_id
+  }
 }
