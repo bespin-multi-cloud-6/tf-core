@@ -21,7 +21,7 @@ locals {
     subnet_id                   = data.aws_subnets.default.ids[0]
 
     user_data_base64 = base64encode(templatefile("templates/user_data.sh.tpl", {
-      profile = "dev"
+      profile     = "dev"
       server_port = 8080
     }))
 
